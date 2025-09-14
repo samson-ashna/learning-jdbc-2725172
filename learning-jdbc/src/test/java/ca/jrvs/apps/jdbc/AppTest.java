@@ -1,4 +1,4 @@
-package com.frankmoley.lil;
+package ca.jrvs.apps.jdbc;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
